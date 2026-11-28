@@ -6,7 +6,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_P963F03.mk
+    $(LOCAL_DIR)/twrp_P963F03.mk
 
 COMMON_LUNCH_CHOICES := \
     twrp_P963F03-user \
