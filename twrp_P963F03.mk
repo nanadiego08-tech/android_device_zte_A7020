@@ -16,7 +16,7 @@ $(call inherit-product, vendor/twrp/config/common.mk)
 $(call inherit-product, device/zte/P963F03/device.mk)
 
 PRODUCT_DEVICE := P963F03
-PRODUCT_NAME := omni_P963F03
+PRODUCT_NAME := twrp_P963F03
 PRODUCT_BRAND := ZTE
 PRODUCT_MODEL := ZTE A7020
 PRODUCT_MANUFACTURER := zte
