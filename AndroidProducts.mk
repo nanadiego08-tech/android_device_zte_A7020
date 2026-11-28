@@ -9,6 +9,6 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/omni_P963F03.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_P963F03-user \
-    omni_P963F03-userdebug \
-    omni_P963F03-eng
+    twrp_P963F03-user \
+    twrp_P963F03-userdebug \
+    twrp_P963F03-eng
